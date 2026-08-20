@@ -25,3 +25,7 @@ Post on StackOverflow by Reimond Hill.
 ### [Curseradio](https://github.com/chronitis/curseradio) <mark style="color:purple;">(Python)</mark>
 
 Command line radio player, repo by chronitis on GitHub,
+
+### [Webarchive snapshot documentation](https://web.archive.org/web/20110823171916/http://inside.radiotime.com/developers/api/opml) <mark style="color:purple;">(Docs)</mark>
+
+Webarchive snapshot API documentation 
